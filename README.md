@@ -9,6 +9,11 @@ Software developer. Author of [UAG (agentcli)](https://github.com/awaku7/agentcl
 - Read: [English](https://awaku7.github.io/democratized-software-production/paper/) / [Japanese](https://awaku7.github.io/democratized-software-production/paper/ja/)
 - Repository: [awaku7/democratized-software-production](https://github.com/awaku7/democratized-software-production)
 
+**What New Builders Need to Build Well** — a companion essay on what young and non-professional builders, including independent developers outside organizations, need in order to build well: a minimum understanding of how systems work, the habit of verifying, and cheap failures, with AI as a teacher and a reviewer.
+
+- Read: [English](https://awaku7.github.io/democratized-software-production/building-well/) / [Japanese](https://awaku7.github.io/democratized-software-production/building-well/ja/)
+- Repository: [awaku7/democratized-software-production](https://github.com/awaku7/democratized-software-production)
+
 **A2A Extension: UPnP Discovery** — a draft specification for discovering, registering, and using A2A agents on a local network via UPnP (SSDP). Discovery is public; access control stays with the A2A protocol itself.
 
 - Read: [English](https://awaku7.github.io/a2a-upnp-discovery/v1) / [Japanese](https://awaku7.github.io/a2a-upnp-discovery/v1/ja/)
@@ -30,6 +35,11 @@ Software developer. Author of [UAG (agentcli)](https://github.com/awaku7/agentcl
 **作れる人が増えた時代のソフトウェア生産** — AIによる開発の広がりの裏側で進むサイロ化、車輪の再発明、運用の負債と、その対処についての論考です。対処は「作る前に探す。作ったら登録する。広げる前に責任者を決める。」
 
 - 読む: [日本語](https://awaku7.github.io/democratized-software-production/paper/ja/) / [英語](https://awaku7.github.io/democratized-software-production/paper/)
+- リポジトリ: [awaku7/democratized-software-production](https://github.com/awaku7/democratized-software-production)
+
+**作れるようになった人が、きっちり作るために** — 若者や、開発を本業としない人、そして組織に属さない個人開発者が、きっちり作るために必要なものについての論考です。第1論考と対になる作る人側の話で、最低限の仕組みの理解、確かめる習慣、安く積んだ失敗の経験、AIを先生とレビュアーとして使うことを扱います。
+
+- 読む: [日本語](https://awaku7.github.io/democratized-software-production/building-well/ja/) / [英語](https://awaku7.github.io/democratized-software-production/building-well/)
 - リポジトリ: [awaku7/democratized-software-production](https://github.com/awaku7/democratized-software-production)
 
 **A2A 拡張: UPnP ディスカバリ** — ローカルネットワーク上の A2A エージェントを UPnP (SSDP) で発見・登録・利用するための拡張仕様の原案です。発見は公開、アクセス制御は A2A 本体に残します。
