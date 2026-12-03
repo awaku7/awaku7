@@ -14,7 +14,7 @@ Software developer. Author of [UAG (agentcli)](https://github.com/awaku7/agentcl
 - Read: [English](https://awaku7.github.io/democratized-software-production/building-well/) / [Japanese](https://awaku7.github.io/democratized-software-production/building-well/ja/)
 - Repository: [awaku7/democratized-software-production](https://github.com/awaku7/democratized-software-production)
 
-**Choosing and Trusting Software When Everyone Can Build** — the third essay of the series, on the users' side: when anyone can publish, appearance no longer grounds trust. The grounds are signals costly to fake, registration, reputation, and verification — and widening the range in which trust is unnecessary.
+**Choosing and Trusting Software When Everyone Can Build** — the third essay of the series, on the users' side: when anyone can publish, appearance no longer grounds trust. The grounds are evidence that costs money, time, or effort, registration, reputation, and verification — and widening the range in which trust is unnecessary.
 
 - Read: [English](https://awaku7.github.io/democratized-software-production/choosing-and-trusting/) / [Japanese](https://awaku7.github.io/democratized-software-production/choosing-and-trusting/ja/)
 - Repository: [awaku7/democratized-software-production](https://github.com/awaku7/democratized-software-production)
@@ -47,7 +47,7 @@ Software developer. Author of [UAG (agentcli)](https://github.com/awaku7/agentcl
 - 読む: [日本語](https://awaku7.github.io/democratized-software-production/building-well/ja/) / [英語](https://awaku7.github.io/democratized-software-production/building-well/)
 - リポジトリ: [awaku7/democratized-software-production](https://github.com/awaku7/democratized-software-production)
 
-**選ぶことと信じること** — シリーズ第3論考。使う側と社会の側の話です。誰でも公開できる時代に、見た目は信じる根拠になりません。根拠になるのは、偽るのに費用がかかる信号、登録、評判、検証。そして信じなくて済む範囲を広げることです。
+**選ぶことと信じること** — シリーズ第3論考。使う側と社会の側の話です。誰でも公開できる時代に、見た目は信じる根拠になりません。根拠になるのは、お金や時間や手間がかかる証拠、登録、評判、検証。そして信じなくて済む範囲を広げることです。
 
 - 読む: [日本語](https://awaku7.github.io/democratized-software-production/choosing-and-trusting/ja/) / [英語](https://awaku7.github.io/democratized-software-production/choosing-and-trusting/)
 - リポジトリ: [awaku7/democratized-software-production](https://github.com/awaku7/democratized-software-production)
