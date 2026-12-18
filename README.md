@@ -24,6 +24,11 @@ Software developer. Author of [UAG (agentcli)](https://github.com/awaku7/agentcl
 - Read: [English](https://awaku7.github.io/a2a-upnp-discovery/v1) / [Japanese](https://awaku7.github.io/a2a-upnp-discovery/v1/ja/)
 - Repository: [awaku7/a2a-upnp-discovery](https://github.com/awaku7/a2a-upnp-discovery)
 
+**The Design of UAG, a Provider-Neutral Agent Runtime** — a draft design paper on UAG, an agent runtime not bound to a single model provider: memory (retention at boundaries, and compaction that is not deletion), the execution loop, sub-agents under inherited authority, and A2A delegation under the same task model, with per-model capability knowledge externalized into the llmcapa catalog.
+
+- Read: [English](https://github.com/awaku7/uag-runtime-design/blob/main/PAPER.md) / [Japanese](https://github.com/awaku7/uag-runtime-design/blob/main/PAPER.ja.md)
+- Repository: [awaku7/uag-runtime-design](https://github.com/awaku7/uag-runtime-design)
+
 ## Projects
 
 - [agentcli](https://github.com/awaku7/agentcli) — UAG: an LLM agent running on your local PC, compatible with various LLM models.
@@ -56,6 +61,11 @@ Software developer. Author of [UAG (agentcli)](https://github.com/awaku7/agentcl
 
 - 読む: [日本語](https://awaku7.github.io/a2a-upnp-discovery/v1/ja/) / [英語](https://awaku7.github.io/a2a-upnp-discovery/v1)
 - リポジトリ: [awaku7/a2a-upnp-discovery](https://github.com/awaku7/a2a-upnp-discovery)
+
+**プロバイダ中立なエージェントランタイム UAG の設計** — 特定のモデルプロバイダに縛られないエージェントランタイム UAG の設計についての論文ドラフトです。記憶（区切りでの保存と、削除ではない圧縮）、実行ループ、権限を継承するサブエージェント、同じタスクモデルでの A2A 連携を扱い、モデルごとの能力の知識は能力カタログ llmcapa へ外部化しています。
+
+- 読む: [日本語](https://github.com/awaku7/uag-runtime-design/blob/main/PAPER.ja.md) / [英語](https://github.com/awaku7/uag-runtime-design/blob/main/PAPER.md)
+- リポジトリ: [awaku7/uag-runtime-design](https://github.com/awaku7/uag-runtime-design)
 
 ## プロジェクト
 
