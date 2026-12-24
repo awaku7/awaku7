@@ -62,7 +62,7 @@ Software developer. Author of [UAG (agentcli)](https://github.com/awaku7/agentcl
 - 読む: [日本語](https://awaku7.github.io/democratized-software-production/choosing-and-trusting/ja/) / [英語](https://awaku7.github.io/democratized-software-production/choosing-and-trusting/)
 - リポジトリ: [awaku7/democratized-software-production](https://github.com/awaku7/democratized-software-production)
 
-**作品とサービスは違う** — シリーズ第4論考。公開することの責任についての話です。作品は作って終わってよいが、サービスは使う人との約束です。名乗りを作品・試作・サービスに分け、サービスと名乗るなら、預かるデータ、セキュリティ、テストに答えてから出す。これから公開する人と、すでに公開した人の両方に向けて書きました。
+**作品とサービスは違う** — シリーズ第4論考。公開することの責任についての話です。作品は作って終わってよいが、サービスは使う人との約束です。名前を作品・試作・サービスに分け、サービスと名乗るなら、預かるデータ、セキュリティ、テストに答えてから出す。これから公開する人と、すでに公開した人の両方に向けて書きました。
 
 - 読む: [日本語](https://awaku7.github.io/democratized-software-production/work-or-service/ja/) / [英語](https://awaku7.github.io/democratized-software-production/work-or-service/)
 - リポジトリ: [awaku7/democratized-software-production](https://github.com/awaku7/democratized-software-production)
