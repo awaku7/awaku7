@@ -19,6 +19,11 @@ Software developer. Author of [UAG (agentcli)](https://github.com/awaku7/agentcl
 - Read: [English](https://awaku7.github.io/democratized-software-production/choosing-and-trusting/) / [Japanese](https://awaku7.github.io/democratized-software-production/choosing-and-trusting/ja/)
 - Repository: [awaku7/democratized-software-production](https://github.com/awaku7/democratized-software-production)
 
+**A Work Is Not a Service** — the fourth essay, on the responsibility of publishing: a work may be made and be done, but a service is a promise to its users. Separate the names — work, prototype, service — and answer for data, security, and testing before taking the name of a service. For those about to publish, and those who already have.
+
+- Read: [English](https://awaku7.github.io/democratized-software-production/work-or-service/) / [Japanese](https://awaku7.github.io/democratized-software-production/work-or-service/ja/)
+- Repository: [awaku7/democratized-software-production](https://github.com/awaku7/democratized-software-production)
+
 **A2A Extension: UPnP Discovery** — a draft specification for discovering, registering, and using A2A agents on a local network via UPnP (SSDP). Discovery is public; access control stays with the A2A protocol itself.
 
 - Read: [English](https://awaku7.github.io/a2a-upnp-discovery/v1) / [Japanese](https://awaku7.github.io/a2a-upnp-discovery/v1/ja/)
@@ -55,6 +60,11 @@ Software developer. Author of [UAG (agentcli)](https://github.com/awaku7/agentcl
 **選ぶことと信じること** — シリーズ第3論考。使う側と社会の側の話です。誰でも公開できる時代に、見た目は信じる根拠になりません。根拠になるのは、お金や時間や手間がかかる証拠、登録、評判、検証。そして信じなくて済む範囲を広げることです。
 
 - 読む: [日本語](https://awaku7.github.io/democratized-software-production/choosing-and-trusting/ja/) / [英語](https://awaku7.github.io/democratized-software-production/choosing-and-trusting/)
+- リポジトリ: [awaku7/democratized-software-production](https://github.com/awaku7/democratized-software-production)
+
+**作品とサービスは違う** — シリーズ第4論考。公開することの責任についての話です。作品は作って終わってよいが、サービスは使う人との約束です。名乗りを作品・試作・サービスに分け、サービスと名乗るなら、預かるデータ、セキュリティ、テストに答えてから出す。これから公開する人と、すでに公開した人の両方に向けて書きました。
+
+- 読む: [日本語](https://awaku7.github.io/democratized-software-production/work-or-service/ja/) / [英語](https://awaku7.github.io/democratized-software-production/work-or-service/)
 - リポジトリ: [awaku7/democratized-software-production](https://github.com/awaku7/democratized-software-production)
 
 **A2A 拡張: UPnP ディスカバリ** — ローカルネットワーク上の A2A エージェントを UPnP (SSDP) で発見・登録・利用するための拡張仕様の原案です。発見は公開、アクセス制御は A2A 本体に残します。
